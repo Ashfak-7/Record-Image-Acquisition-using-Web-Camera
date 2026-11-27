@@ -64,7 +64,7 @@ import time
 cap = cv2.VideoCapture(0)
 ret, frame = cap.read()
 if ret:
-    cv2.imwrite("captured_frame.jpg", frame)
+    cv2.imwrite("captured_image.jpg", frame)
 cap.release()
 ```
 
@@ -155,24 +155,26 @@ cap.release()
 ## Output
 
 ### i) Write the frame as JPG image
-Captured image is saved as `ASHFAK.jpg`
+Captured image is saved as `captured_image.jpg`
 
-<img width="512" height="410" alt="image" src="https://github.com/user-attachments/assets/0ea79a99-f288-43f6-b41a-4f4ed4be0345" />
+<img width="512" height="410" alt="image" src="https://github.com/user-attachments/assets/78478d28-4a72-4022-82ad-de8307f157a9" />
+
 
 ### ii) Display the video
 Live webcam video is displayed
 
-<img width="512" height="389" alt="image" src="https://github.com/user-attachments/assets/efc32d16-353a-4afc-8191-dddf9311312d" />
+<img width="512" height="389" alt="image" src="https://github.com/user-attachments/assets/b0f3f3ae-2fca-4005-9a33-fff92d29cca2" />
+
 
 ### iii) Display the video by resizing the window
 Video is shown in resized resolution (640 × 480)
 
-<img width="266" height="389" alt="image" src="https://github.com/user-attachments/assets/d7270166-2ef2-4f1a-8299-13fa4042dd3f" />
+<img width="266" height="389" alt="image" src="https://github.com/user-attachments/assets/fca43219-7065-4f8e-b730-f7b3417a3178" />
 
 ### iv) Rotate and display the video
 Video is displayed after rotation (90° clockwise)
 
-<img width="297" height="389" alt="image" src="https://github.com/user-attachments/assets/3c5a1a8d-2671-42f6-9bb4-8ba460720bf3" />
+<img width="297" height="389" alt="image" src="https://github.com/user-attachments/assets/2e729cdc-dd15-4872-8e67-30441022bd5c" />
 
 
 
